@@ -1,7 +1,7 @@
 // =======================================================
 // WEBSITE NAME (NICKNAME)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "MP40 Top Up";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
@@ -17,7 +17,7 @@ var telegram_group_link = "telegram group link";
 // YOUTUBE CHANNEL LINK
 // =======================================================
 var youtube_channel_link = "YouTube channel link";
-
+https://www.youtube.com/@MX_HASAN_YT
 // =======================================================
 // NOTIFICATION TEXT
 // =======================================================
